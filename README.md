@@ -1,6 +1,4 @@
-# <img src="img/header.png"/>
-
-<img src="https://komarev.com/ghpvc/?username=cgobat&color=blue" alt="Profile views"/></p>
+# <img src="img/header.png" width="100%" />
 
 $\mathcal{I}$...
 
@@ -19,7 +17,8 @@ My Pinned repositories section below showcases some notable projects I've contri
 
 <details>
 <summary>GitHub Stats 📊</summary>
+<p><img src="https://komarev.com/ghpvc/?username=cgobat&color=blue" alt="Profile views"/></p>
 <p align="center">
-  <img src="./github-metrics.svg" alt="metrics">
+  <img src="./github-metrics.svg" alt="GitHub contribution metrics" />
 </p>
 </details>
