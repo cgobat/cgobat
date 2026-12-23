@@ -4,6 +4,8 @@
   <strong>Astronomy &middot; Scientific software &middot; Space mission engineering</strong>
 </p>
 
+<br/>
+
 I'm an astronomy graduate student at San Diego State University and a software engineer working at the intersection of observational astrophysics, scientific computing, and space systems.
 
 - **Research:** Time-domain astrophysics, explosive transients (supernovae and gamma-ray bursts); optical photometry and spectroscopy; ground-based telescope instrumentation.
@@ -11,9 +13,13 @@ I'm an astronomy graduate student at San Diego State University and a software e
 - **Engineering:** Spacecraft telemetry and data handling, mission & science operations, and data archiving. Missions I've worked on directly include NASA's Lucy, PUNCH, New Horizons, Quicksounder, and CubIXSS.
 - **Tinkering:** Electronics, embedded systems, Linux system administration, protocol/network analysis, reverse engineering.
 
+<br/>
+
 <aside>
-I &#x2764; Python, [free software](https://www.gnu.org/philosophy/free-sw.html), and [open science](https://science.nasa.gov/open-science/).
+I &#x2764; Python, <a href="https://www.gnu.org/philosophy/free-sw.html">free software</a>, and <a href="https://science.nasa.gov/open-science/">open science</a>.
 </aside>
+
+<br/>
 
 <details>
 <summary>GitHub Stats 📊</summary>
